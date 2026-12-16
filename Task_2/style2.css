@@ -1,0 +1,80 @@
+
+body {
+    font-family: Arial;
+    background-color: lightgray;
+}
+
+/* Common box style */
+.box {
+    width: 150px;
+    height: 80px;
+    padding: 15px;
+    margin: 10px;
+    text-align: center;
+    border: 3px solid black;
+}
+
+/* Three different boxes */
+.box1 {
+    background-color: lightblue;
+    border-color: blue;
+    border-radius: 10px;
+}
+
+.box2 {
+    background-color: lightgreen;
+    border-color: green;
+    border-radius: 20px;
+}
+
+.box3 {
+    background-color: lightpink;
+    border-color: red;
+    border-radius: 30px;
+}
+
+/* Block display */
+.block {
+    display: block;
+    background-color: yellow;
+    padding: 10px;
+    margin: 10px;
+}
+
+/* Inline display */
+.inline {
+    display: inline;
+    background-color: orange;
+    padding: 10px;
+}
+
+/* Inline-block display */
+.smallbox {
+    display: inline-block;
+    width: 120px;
+    height: 60px;
+    background-color: lightblue;
+    border: 2px solid blue;
+    padding: 10px;
+    margin: 5px;
+}
+
+/* Content-box */
+.contentbox {
+    box-sizing: content-box;
+    width: 150px;
+    padding: 20px;
+    border: 5px solid red;
+    background-color: lightyellow;
+    margin: 10px;
+}
+
+/* Border-box */
+.borderbox {
+    box-sizing: border-box;
+    width: 150px;
+    padding: 20px;
+    border: 5px solid green;
+    background-color: lightgreen;
+    margin: 10px;
+}
