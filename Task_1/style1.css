@@ -1,0 +1,46 @@
+
+/* Element Selector */
+p {
+    color: blue;
+    font-size: 18px;
+}
+
+/* ID Selector */
+#mybox {
+    background-color: lightyellow;
+    padding: 15px;
+    border: 2px solid black;
+}
+
+/* Class Selector */
+.special {
+    color: red;
+    font-weight: bold;
+}
+
+/* Attribute Selector */
+a[href*="http"] {
+    color: green;
+}
+
+/* Hover Pseudo-class */
+a:hover {
+    color: orange;
+}
+
+/* First Letter Pseudo-element */
+p::first-letter {
+    font-size: 25px;
+    color: red;
+}
+
+/* Nth-child Selector */
+li:nth-child(even) {
+    background-color: lightblue;
+}
+
+/* Before Pseudo-element */
+h2::before {
+    content: "★ ";
+    color: orange;
+}
