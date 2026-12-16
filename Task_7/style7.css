@@ -1,0 +1,65 @@
+
+body {
+    background-color: lightyellow;
+    font-family: Arial;
+    padding: 20px;
+}
+
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+h2 {
+    color: darkgreen;
+}
+
+/* Font Properties */
+
+.family {
+    font-family: Arial;
+}
+
+.size {
+    font-size: 24px;
+}
+
+.weight {
+    font-weight: bold;
+}
+
+.style {
+    font-style: italic;
+}
+
+/* Text Properties */
+
+.center {
+    text-align: center;
+}
+
+.underline {
+    text-decoration: underline;
+}
+
+.uppercase {
+    text-transform: uppercase;
+}
+
+/* Letter and Word Spacing */
+
+.letter {
+    letter-spacing: 5px;
+}
+
+.word {
+    word-spacing: 15px;
+}
+
+/* Google Font */
+
+.google {
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    color: blue;
+}
