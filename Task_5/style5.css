@@ -1,0 +1,55 @@
+
+body {
+    text-align: center;
+    font-family: Arial;
+    background-color: lightyellow;
+}
+
+h1 {
+    color: darkblue;
+}
+
+h2 {
+    color: darkgreen;
+}
+
+/* Exercise 1: Button Transition */
+
+.mybutton {
+    background-color: blue;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+
+    transition: background-color 0.3s;
+}
+
+.mybutton:hover {
+    background-color: red;
+}
+
+/* Exercise 2: Rotate Animation */
+
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+    margin: 40px auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    animation: rotate 2s linear infinite;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
