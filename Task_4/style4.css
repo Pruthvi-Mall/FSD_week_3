@@ -1,0 +1,58 @@
+
+body {
+    font-family: Arial;
+    background-color: lightgray;
+    margin: 0;
+}
+
+h1 {
+    text-align: center;
+    color: blue;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: black;
+    padding: 10px;
+}
+
+/* Remove Bullets */
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+/* Horizontal Menu */
+li {
+    display: inline-block;
+    margin: 10px;
+}
+
+/* Links */
+a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+
+/* Hover Effect */
+a:hover {
+    background-color: orange;
+    color: black;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    li {
+        display: block;
+        margin: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+}
